@@ -4,34 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>西维纳尔 · Civinar</title>
-<meta name="description" content="西维纳尔的个人主页：Minecraft 模组与数据包、SillyTavern 工具。">
+<meta name="description" content="西维纳尔的个人主页：Minecraft 模组、SillyTavern 工具与其他小东西。">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
-  body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px;
+  body { margin:0; padding:48px 24px 64px;
     font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
     background:#101418; color:#e8edf2; }
-  main { max-width:640px; width:100%; }
+  main { max-width:880px; margin:0 auto; }
   h1 { font-size:2.2rem; margin:0 0 8px; }
-  .sub { color:#9fb0c0; margin:0 0 32px; line-height:1.7; }
-  ul { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
-  a.card { display:block; padding:16px 18px; border:1px solid #2a343f; border-radius:12px;
-    color:inherit; text-decoration:none; background:#161c22; }
+  .sub { color:#9fb0c0; margin:0 0 8px; line-height:1.7; }
+  h2 { font-size:1.15rem; margin:36px 0 14px; color:#c7d3df; }
+  ul { list-style:none; padding:0; margin:0; display:grid; gap:12px;
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
+  a.card { display:block; height:100%; padding:16px 18px; border:1px solid #2a343f;
+    border-radius:12px; color:inherit; text-decoration:none; background:#161c22; }
   a.card:hover { border-color:#4a5a6a; }
   a.card b { display:block; margin-bottom:4px; }
-  a.card span { color:#9fb0c0; font-size:.92rem; line-height:1.6; }
-  footer { margin-top:32px; color:#6b7a89; font-size:.85rem; }
+  a.card span { display:block; color:#9fb0c0; font-size:.92rem; line-height:1.6; }
+  a.card code { display:block; margin-top:10px; color:#6b7a89; font-size:.8rem; }
+  footer { margin-top:44px; color:#6b7a89; font-size:.85rem; line-height:1.8; }
+  footer a { color:#9fb0c0; }
 </style>
 </head>
 <body>
 <main>
   <h1>西维纳尔</h1>
-  <p class="sub">这里放我做的一些小东西：Minecraft 模组与数据包、SillyTavern 工具等。站点还在慢慢搭，先把项目入口放在这里。</p>
-  <ul>
-    <li><a class="card" href="https://github.com/Civinar-Riley/st-penguin-cue-card"><b>企鹅提词板</b><span>SillyTavern 酒馆助手脚本：给角色卡加提词与快捷面板。</span></a></li>
-    <li><a class="card" href="https://github.com/Civinar-Riley"><b>GitHub · Civinar-Riley</b><span>其他项目和代码都在这里。</span></a></li>
-  </ul>
-  <footer>civinar.loc.cc</footer>
+  <p class="sub">这里放我做的一些小东西：Minecraft 模组、SillyTavern 工具等。站点还在慢慢搭，先把项目入口放在这里。</p>
+  <section>
+    <h2>Minecraft</h2>
+    <ul>
+      <li><a class="card" href="https://github.com/Civinar-Riley/chinesefolklore"><b>莱利的中式民俗</b><span>Minecraft 1.21.1 NeoForge 模组：桃木建筑、双纹窗格、青铜鼎、燃香与朱砂。</span><code>chinesefolklore</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/hiddendoors"><b>隐藏门</b><span>NeoForge 1.21.1 模组：白板隐藏门 Shift+右键完整方块，即可伪装成它的外观。</span><code>hiddendoors</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/mobcards"><b>生物卡</b><span>用可叠加的卡捕捉生物，再释放到任何地方。需要瓶中生物模组。</span><code>mobcards</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/bottledmobs"><b>瓶中生物</b><span>把怪物捕捉到玻璃罐里并展示出来（Minecraft 1.21.1 NeoForge）。</span><code>bottledmobs</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/better-nether-portal"><b>莱利的更好的地狱门</b><span>Minecraft 1.21.1 / NeoForge 任意形状地狱门模组。</span><code>better-nether-portal</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/fangyi"><b>方译 Fangyi</b><span>Minecraft Java 模组汉化工作台：在浏览器中识别语言、补全中文、校对并导出资源包。</span><code>fangyi</code></a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>SillyTavern</h2>
+    <ul>
+      <li><a class="card" href="https://github.com/Civinar-Riley/st-penguin-cue-card"><b>企鹅提词板</b><span>酒馆助手脚本：悬浮面板管理角色名与台词格式，点击注入输入框并定位光标。</span><code>st-penguin-cue-card</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/opening-page-generator"><b>开场页生成器</b><span>拖拽区块可视化编排角色卡开场页，导出自包含单文件 HTML。</span><code>opening-page-generator</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/st-penguin-opener_selector"><b>开场白助手</b><span>弹窗浏览并切换角色卡开场白，一键返回开场页。</span><code>st-penguin-opener_selector</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/character-card-vault"><b>角色卡管理工具</b><span>基于 Cloudflare Pages 和 Telegram 频道 Bot 的角色卡管理工具。</span><code>character-card-vault</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/SillyTavern-AntiNarrow"><b>AntiNarrow</b><span>让酒馆里所有楼层内容铺满整条聊天列，一个都不窄。</span><code>SillyTavern-AntiNarrow</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/st-penguin-command-panel"><b>默认命令面板</b><span>适用于 SillyTavern 的默认命令面板酒馆助手插件。</span><code>st-penguin-command-panel</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/st-penguin-scroll-top"><b>自动回顶</b><span>AI 生成结束后自动回到当前楼层顶部，持续锚定对抗卡片渲染。</span><code>st-penguin-scroll-top</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/st-dual-ambience"><b>双侧氛围</b><span>在酒馆左右两边显示视频或图片的酒馆助手插件。</span><code>st-dual-ambience</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/tavern-floating-music-player"><b>桃桃 · 余音</b><span>酒馆助手悬浮音乐播放器（二改版，原作：桃mini）。</span><code>tavern-floating-music-player</code></a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>其他工具</h2>
+    <ul>
+      <li><a class="card" href="https://github.com/Civinar-Riley/keyfolio"><b>Keyfolio</b><span>本地优先的 API 密钥资产管理器：验证密钥、拉取模型、跟踪余额、导出客户端配置。</span><code>keyfolio</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/riley-media-log"><b>书影集</b><span>个人的书影音记录工具：电影、剧集、动漫、综艺、小说、漫画。</span><code>riley-media-log</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/riley-game-hall"><b>网页游戏厅</b><span>21点、炸金花、扫雷、赛马、连连看、六边形消消乐，一个大厅随便玩。</span><code>riley-game-hall</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/discord-penguin-preset-messages"><b>Discord 预设消息速发</b><span>油猴脚本：无需 Bot，选中预设消息即填入输入框，回车发送。</span><code>discord-penguin-preset-messages</code></a></li>
+      <li><a class="card" href="https://github.com/Civinar-Riley/PlantsVsZombiesRH_tool_4.1"><b>植物大战僵尸融合版修改器</b><span>非官方修改器，改自 blycr/PlantsVsZombiesRH_tool。</span><code>PlantsVsZombiesRH_tool_4.1</code></a></li>
+    </ul>
+  </section>
+  <footer>
+    civinar.loc.cc · <a href="https://github.com/Civinar-Riley">GitHub · Civinar-Riley</a>
+  </footer>
 </main>
 </body>
 </html>
