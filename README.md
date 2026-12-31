@@ -7,6 +7,10 @@
 ## Minecraft
 
 - [莱利的中式民俗](https://github.com/Civinar-Riley/chinesefolklore) — Minecraft 1.21.1 NeoForge 模组：桃木建筑、双纹窗格、青铜鼎、燃香与朱砂。
+- [莱利的大运](https://github.com/Civinar-Riley/riley-dayun) — Minecraft 1.21.1 NeoForge 双座五轴厢式半挂重卡。
+- [莱利的装饰模组](https://github.com/Civinar-Riley/rileys-decor) — Minecraft 1.21.1 NeoForge 建筑与装饰方块。
+- [莱利的拆解台](https://github.com/Civinar-Riley/riley-disassembly) — Minecraft 1.21.1 NeoForge 模组，支持材料回收、附魔分离和漏斗自动拆解。
+- [诅咒之土：驯化](https://github.com/Civinar-Riley/cursed-earth-tamed) — 规则可控化版本：修复原版逻辑缺陷，刷怪规则可配置、可由数据包驱动，默认体验与原模组一致。
 - [隐藏门](https://github.com/Civinar-Riley/hiddendoors) — NeoForge 1.21.1 模组：白板隐藏门 Shift+右键完整方块，即可伪装成它的外观。
 - [生物卡](https://github.com/Civinar-Riley/mobcards) — 用可叠加的卡捕捉生物，再释放到任何地方。需要瓶中生物模组。
 - [瓶中生物](https://github.com/Civinar-Riley/bottledmobs) — 把怪物捕捉到玻璃罐里并展示出来（Minecraft 1.21.1 NeoForge）。
